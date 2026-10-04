@@ -1028,6 +1028,7 @@ The verification suite reports:
 
 ## Student Details
 
-**Name:** Alan P Ali  
-**Roll No.:** TCR24CS008  
-**Class:** CSE/S3
+**Name:** Archith Sunil  
+**Roll No.:** TCR24CS015 
+**Class:** CSE/S5
+
